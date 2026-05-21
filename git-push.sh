@@ -13,6 +13,6 @@ git commit -m "Ready for Render deployment"
 
 git branch -M main
 
-git remote add origin https://github.com/<your-user>/<your-repo>.git
+git remote add origin https://github.com/keithabetse/keithabetse_profile.git
 
 git push -u origin main
