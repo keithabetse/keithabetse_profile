@@ -1,0 +1,1 @@
+web: gunicorn keithabetse_profile.wsgi --log-file -

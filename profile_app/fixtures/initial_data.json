@@ -1,0 +1,158 @@
+[
+  {
+    "model": "profile_app.profile",
+    "pk": 1,
+    "fields": {
+      "full_name": "Keithabetse Moleleki",
+      "title": "Applications Developer",
+      "location": "Maseru, Lesotho",
+      "phone_primary": "+266 6340 8004",
+      "phone_secondary": "+266 57718422",
+      "email": "keithabetsemoleleki18@gmail.com",
+      "summary": "Computing graduate and IT professional with practical experience in software development, systems support, and business process automation. Currently serving at Lesotho Electricity Company (LEC), where I developed and deployed the LEC Supplier Management System using Django, Python, SQL, and web technologies. Skilled in backend development, database management, and application deployment.",
+      "profile_image": "",
+      "github_url": "",
+      "linkedin_url": ""
+    }
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 1,
+    "fields": {"profile": 1, "name": "Python", "category": "backend", "proficiency": 90}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 2,
+    "fields": {"profile": 1, "name": "Django", "category": "backend", "proficiency": 88}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 3,
+    "fields": {"profile": 1, "name": "REST API Development", "category": "backend", "proficiency": 82}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 4,
+    "fields": {"profile": 1, "name": "MySQL / PostgreSQL", "category": "database", "proficiency": 85}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 5,
+    "fields": {"profile": 1, "name": "SQL", "category": "database", "proficiency": 88}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 6,
+    "fields": {"profile": 1, "name": "HTML / CSS", "category": "frontend", "proficiency": 85}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 7,
+    "fields": {"profile": 1, "name": "JavaScript", "category": "frontend", "proficiency": 78}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 8,
+    "fields": {"profile": 1, "name": "React (basic)", "category": "frontend", "proficiency": 60}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 9,
+    "fields": {"profile": 1, "name": "Node.js (basic)", "category": "frontend", "proficiency": 55}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 10,
+    "fields": {"profile": 1, "name": "Git / GitHub", "category": "devops", "proficiency": 82}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 11,
+    "fields": {"profile": 1, "name": "Docker", "category": "devops", "proficiency": 65}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 12,
+    "fields": {"profile": 1, "name": "Power BI", "category": "devops", "proficiency": 70}
+  },
+  {
+    "model": "profile_app.skill",
+    "pk": 13,
+    "fields": {"profile": 1, "name": "Zabbix / Wazuh", "category": "networking", "proficiency": 68}
+  },
+  {
+    "model": "profile_app.experience",
+    "pk": 1,
+    "fields": {
+      "profile": 1,
+      "company": "Lesotho Electricity Company (LEC)",
+      "role": "IT Support / Intern",
+      "start_date": "2024",
+      "end_date": "Present",
+      "is_current": true,
+      "order": 1
+    }
+  },
+  {
+    "model": "profile_app.experiencepoint",
+    "pk": 1,
+    "fields": {"experience": 1, "text": "Developed and deployed LEC Supplier Management System for internal supplier registration and management.", "order": 1}
+  },
+  {
+    "model": "profile_app.experiencepoint",
+    "pk": 2,
+    "fields": {"experience": 1, "text": "Built using Django, Python, SQL, HTML, CSS, JavaScript and managed local deployment.", "order": 2}
+  },
+  {
+    "model": "profile_app.experiencepoint",
+    "pk": 3,
+    "fields": {"experience": 1, "text": "Automated supplier onboarding workflows and improved data management efficiency.", "order": 3}
+  },
+  {
+    "model": "profile_app.experiencepoint",
+    "pk": 4,
+    "fields": {"experience": 1, "text": "Provided user support, troubleshooting, and maintenance for IT systems.", "order": 4}
+  },
+  {
+    "model": "profile_app.experience",
+    "pk": 2,
+    "fields": {
+      "profile": 1,
+      "company": "Avani Hotels & Resorts",
+      "role": "IT Intern",
+      "start_date": "2023",
+      "end_date": "2023",
+      "is_current": false,
+      "order": 2
+    }
+  },
+  {
+    "model": "profile_app.experiencepoint",
+    "pk": 5,
+    "fields": {"experience": 2, "text": "Provided first-line IT support, system maintenance, and network troubleshooting.", "order": 1}
+  },
+  {
+    "model": "profile_app.education",
+    "pk": 1,
+    "fields": {
+      "profile": 1,
+      "degree": "BSc in Computing",
+      "institution": "Botho University",
+      "start_year": "2021",
+      "end_year": "2025"
+    }
+  },
+  {
+    "model": "profile_app.project",
+    "pk": 1,
+    "fields": {
+      "profile": 1,
+      "title": "LEC Supplier Management System",
+      "description": "Designed and implemented a full-stack supplier management application for Lesotho Electricity Company's internal operations. Features include supplier registration, document management, multi-stage approval workflows, and reporting dashboards.",
+      "tech_stack": "Django, Python, MySQL, HTML, CSS, JavaScript",
+      "github_url": "",
+      "live_url": "",
+      "order": 1
+    }
+  }
+]
